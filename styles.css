@@ -1,0 +1,262 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.background-pic{
+    background-image: url("./assets/3.jpg");
+    height: 200px;
+    width: 100%;
+    background-position: center;
+}
+.my-img{
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: -100px;
+    margin-left: 20px;
+    border: 3px solid rgb(12, 12, 12);
+    height: 200px;
+    width: 200px;
+}
+.first-h{
+    margin-left: 15px;
+    font-size: 22px;
+    gap: 20px;
+}
+.first-p{
+    margin-left: 15px;
+    font-size: 18px;
+}
+.big-div{
+ display: flex;   
+}
+.my-div{
+    width: 90%;
+}
+.Contact{  
+  margin-right: 30px;
+  background-color: #007bff;
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 10%;
+  color: white;
+}
+.main-div{
+    display: flex;
+}
+.left-div{
+    width: 80%;
+    border: none;
+    padding: 30px;
+    background-color: #F3F6FF;
+    margin-right: 10px;
+    margin-left: 60px;
+    font-size: 16px;
+    overflow: hidden;
+    text-align: left;
+    border-radius: 10px;
+}
+.right-div{
+    border: none;
+    padding: 20px;
+    background-color: #F3F6FF;
+    width: 20%;
+    margin-left: 10px;
+    margin-right: 40px;
+    text-align: left;
+    border-radius: 10px;
+}
+
+.main-tags{
+    display: flex;
+    margin-top: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.left2-div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    width: 50%;
+    align-items: center;
+    border: none;
+    background-color: #F3F6FF;
+    padding: 30px;
+    margin-right: 10px;
+    margin-left: 60px;
+    border-radius: 10px;
+}
+.left2-p{
+    gap: 100px;
+    text-align: end;
+}
+.img-1{
+    height: 50px;
+    margin-right: 10px;
+}
+.img-2{
+    height: 50px;
+    margin-right: 10px;
+}
+.img-5{
+    height: 50px;
+    margin-right: 10px;
+
+}
+    
+.img-6{
+    height: 50px;
+}
+.right2-div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 50%;
+    align-items: center;
+    border: none;
+    padding: 30px;
+    margin-right: 40px;
+    background-color: #F3F6FF;
+    border-radius: 10px;
+}
+.img-3{
+    height: 50px;
+    margin-right: 10px;
+}
+.img-4{
+    height: 50px;
+    margin-right: 10px;
+}
+.img-7{
+    height: 50px;
+    margin-right: 10px;
+}
+.img-8{
+    height: 50px;
+}
+.education{
+    display: flex;
+    margin-top: 25px;
+}
+.left3{
+    border: none;
+    background-color: #F3F6FF;
+    text-align: left;
+    width: 60%;
+    margin-left: 60px;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+.right3{
+    border: none;
+    background-color: #F3F6FF;
+    text-align: left;
+    width: 40%;
+    margin-right: 40px;
+    border-radius: 10px;
+}
+.footer{
+    margin-right: 40px;
+    margin-top: 20px;
+    margin-left: 60px;
+    width: 92.5%;
+    background: #F3F6FF;
+    padding: 15px 25px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+}
+
+.footer-item{
+    display: flex;
+    align-items: left;
+    gap: 8px;
+    font-size: 15px;
+    color: #000;
+}
+
+.footer-item i{
+    font-size: 20px;
+    color: #3b82f6;
+}
+
+.footer-item a{
+    text-decoration: none;
+    color: #2563eb;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 700px){
+    .main-div{
+        flex-direction: column;
+        align-items: center;
+        
+    }
+    .left-div{
+        width: 90%;
+        align-self: center;
+        margin: 10px 20px;
+    }
+    .right-div{
+        margin: 10px 20px;
+        width: 90%;
+        align-self: center;      
+    }
+    .main-tags{
+        flex-direction: column;
+        align-items: center;
+    }
+    .left2-div{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        gap: 20px;
+        margin: 0px 20px;
+        width: 90%;
+    }
+    .right2-div{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        margin: 0px 20px;
+        margin-left: auto;
+        width: 90%;
+
+    }
+    .education{
+        flex-direction: column;
+        align-items: center;
+    }
+    .left3{
+       margin-left: auto;
+       width: 90%;
+       margin: 10px 20px;
+    }
+    .right3{
+      margin:10px 20px;
+      width: 90%;
+    }
+    .footer{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        background-color: #F3F6FF;
+        margin: 10px 28px;
+        width: 90%;
+
+    }
+    .background-pic{
+        width: 100%;
+    }
+}
+
